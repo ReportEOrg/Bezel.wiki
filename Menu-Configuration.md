@@ -84,41 +84,43 @@ Sub Menu Item Attributes
 </table>
 
 Sample Configuration
-`{`
-    `"menuItems":[`
-            `{`
-                `"id"       : "Dashboard",`
- 			`"group"    : "Dashboard",`
- 			`"name"     : "Dashboard",`
- 			`"iconClass": "fa fa-dashboard fa-fw",`
- 			`"href"     : "../dashboard/dashboard.html?group=Dashboard&target=Dashboard",`
- 			`"pageContent" : "dashboard_content.html"`
- 		`},`
-                 `{`
- 			`"id"       : "Model",`
- 			`"group"    : "Model",`
- 			`"name"     : "Model",`
- 			`"iconClass": "fa fa-table fa-fw",`
- 			`"subMenuItems": [`
- 				`{`
- 				    `"id"  : "ManageModel",`
- 					`"name": "Manage Model",`
- 					`"href": "../model/model.html?group=Model&target=ManageModel",`
- 					`"pageContent" : "model_content.html"`
- 				`},`
- 				`{`
- 					`"id"  : "NewSimpleTableModel",`
- 					`"name": "New Simple Table Model",`
- 					`"href": "../model/model.html?group=Model&target=NewSimpleTableModel",`
- 					`"pageContent" : "model_wizard_simple_table.html"`
- 				`},`
- 				`{`
- 					`"id"  : "NewJoinedQueryModel",`
- 					`"name": "New Joined Query Model",`
- 					`"href": "../model/model.html?group=Model&target=NewJoinedQueryModel",`
- 					`"pageContent" : "model_wizard_joined_query.html"`
- 				`}			`
- 			`]`
- 		`}`
-         `]`
- `}`
+```
+{
+    "menuItems":[
+        {
+            "id"       : "Dashboard",
+            "group"    : "Dashboard",
+            "name"     : "Dashboard",
+            "iconClass": "fa fa-dashboard fa-fw",
+            "href"     : "../dashboard/dashboard.html?group=Dashboard&target=Dashboard",
+            "pageContent" : "dashboard_content.html"
+        },
+        {
+            "id"       : "Model",
+            "group"    : "Model",
+            "name"     : "Model",
+            "iconClass": "fa fa-table fa-fw",
+            "subMenuItems": [
+                {
+                    "id"  : "ManageModel",
+                    "name": "Manage Model",
+                    "href": "../model/model.html?group=Model&target=ManageModel",
+                    "pageContent" : "model_content.html"
+                },
+                {
+                    "id"  : "NewSimpleTableModel",
+                    "name": "New Simple Table Model",
+                    "href": "../model/model.html?group=Model&target=NewSimpleTableModel",
+                    "pageContent" : "model_wizard_simple_table.html"
+                },
+                {
+                    "id"  : "NewJoinedQueryModel",
+                    "name": "New Joined Query Model",
+                    "href": "../model/model.html?group=Model&target=NewJoinedQueryModel",
+                    "pageContent" : "model_wizard_joined_query.html"
+                }			`
+            ]
+        }
+    ]
+ }
+```
